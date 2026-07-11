@@ -1,4 +1,5 @@
 using System.Drawing;
+using System.IO;
 using System.Windows.Forms;
 using VioletTooth.Localization;
 
@@ -57,6 +58,12 @@ public sealed class TrayService : IDisposable
 
     private static Icon CreateIcon()
     {
+        var path = Path.Combine(AppContext.BaseDirectory, "app.ico");
+        if (File.Exists(path))
+        {
+            return new Icon(path);
+        }
+
         var bitmap = new Bitmap(32, 32);
         using (var g = Graphics.FromImage(bitmap))
         {
