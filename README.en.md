@@ -2,9 +2,21 @@
 
 [中文](README.md)
 
-A minimal Windows Bluetooth utility: manage pairings, scan devices, and auto-disconnect idle connections by rule.
+A ridiculously simple Bluetooth utility for Windows's godawful Bluetooth stack.
 
-Built for devices where Windows auto-connect falls short—like DualSense controllers or off-brand headphones that linger in the system after power-off or disconnect, won't clear, and won't reconnect.
+Manage pairings and auto-kick idle connections by rule. Built for devices with poor auto-connect behavior—like the PS5 DualSense or off-brand headphones that linger after power-off or disconnect, won't clear, and won't reconnect.
+
+Built with .NET. ~52MB RAM; ~0% CPU idle on a 5700X3D.
+
+## Screenshots
+
+**Main window** — view paired devices, scan nearby devices, and manage connections
+
+![Main window](docs/main-window.png)
+
+**Auto-kick settings** — configure global or per-name idle / startup disconnect rules
+
+![Auto-kick settings](docs/auto-kick-settings.png)
 
 ## Features
 
